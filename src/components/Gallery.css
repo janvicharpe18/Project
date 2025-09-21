@@ -1,0 +1,38 @@
+.gallery {
+  text-align: center;
+  padding: 4rem 2rem;
+  background: #fff;
+  width: 100vw;
+}
+
+.gallery h2 {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 2rem;
+  color: #333;
+}
+
+.gallery h2 span {
+  color: #b38b2e;
+}
+
+/* Masonry-like grid */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.gallery-grid img {
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  object-fit: cover;
+  transition: transform 0.3s;
+}
+
+.gallery-grid img:hover {
+  transform: scale(1.05);
+}

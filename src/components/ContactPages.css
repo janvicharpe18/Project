@@ -1,0 +1,117 @@
+.contact-page {
+  font-family: Arial, sans-serif;
+  color: #333;
+  width: 100vw;
+}
+
+/* Banner */
+.contact-banner {
+  background: url("https://media.istockphoto.com/id/1158575634/photo/interior-with-armchair-and-coffee-table-3d-rendering.jpg?s=612x612&w=0&k=20&c=eBrIx3t7p5yElgACCtkJ2Z0gUCTfBfjF_tWPRHU6cmw=") center/cover no-repeat;
+  text-align: center;
+  padding: 80px 20px;
+  color: #000;
+}
+
+.contact-banner h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.contact-banner p {
+  font-size: 14px;
+  color: #555;
+}
+
+/* Container */
+.contact-container {
+  max-width: 1100px;
+  margin: 50px auto;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.contact-container h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.contact-container .subtitle {
+  font-size: 14px;
+  color: #777;
+  margin-bottom: 40px;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Content */
+.contact-content {
+  display: flex;
+  gap: 50px;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+/* Left info */
+.contact-info {
+  flex: 1;
+  text-align: left;
+}
+
+.info-item {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 30px;
+  gap: 15px;
+}
+
+.info-item h3 {
+  font-size: 18px;
+  margin-bottom: 5px;
+}
+
+/* Right form */
+.contact-form {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  text-align: left;
+}
+
+.contact-form label {
+  font-size: 14px;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.contact-form button {
+  background: #b88e2f;
+  color: #fff;
+  border: none;
+  padding: 12px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 6px;
+  margin-top: 10px;
+}
+
+.contact-form button:hover {
+  background: #967426;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .contact-content {
+    flex-direction: column;
+  }
+}

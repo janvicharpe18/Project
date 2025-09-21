@@ -1,0 +1,115 @@
+.inspiration {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 4rem 2rem;
+  background: #fdf8f3;
+  gap: 2rem;
+}
+
+.inspiration-left {
+  flex: 1;
+  max-width: 500px;
+}
+
+.inspiration-left h2 {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.inspiration-left p {
+  font-size: 1rem;
+  color: #555;
+  margin-bottom: 1.5rem;
+}
+
+.inspiration-left .btn {
+  background: #b38b2e;
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.inspiration-left .btn:hover {
+  background: #916f20;
+}
+
+.inspiration-right {
+  flex: 1;
+  width: 100%;       /* ✅ take full width */
+  min-height: 400px; /* ✅ ensures swiper is visible */
+}
+
+.room-card {
+  position: relative;
+  border-radius: 8px;
+  overflow: hidden;
+  width: 100%;
+  height: 100%;
+}
+
+.room-card img {
+  width: 100%;
+  height: 100%;     /* ✅ fill swiper container */
+  max-height: 500px; /* ✅ keep proportion under control */
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.room-info {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 0.8rem 1rem;
+  border-radius: 6px;
+}
+
+.room-info span {
+  font-size: 0.8rem;
+  color: #555;
+}
+
+.room-info h3 {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-top: 0.3rem;
+}
+
+/* Swiper Container Fix */
+.swiper {
+  width: 100%;
+  height: 100%;
+}
+
+.swiper-slide {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Swiper Navigation Buttons */
+.swiper-button-next,
+.swiper-button-prev {
+  color: #b38b2e !important;
+}
+
+.swiper-pagination-bullet {
+  background: #b38b2e !important;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .inspiration {
+    flex-direction: column;
+    text-align: center;
+  }
+  .inspiration-right {
+    width: 100%;
+    min-height: 300px; /* ✅ smaller height for mobile */
+  }
+}
