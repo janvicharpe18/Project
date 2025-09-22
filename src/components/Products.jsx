@@ -23,27 +23,27 @@ export default function Products() {
       price: "Rp 7.000.000",
       oldPrice: "Rp 14.000.000",
       discount: "-50%",
-      image: "https://i.ibb.co/zn7pp77/sofa1.jpg",
+      image: "https://www.qualityfurniturerental.com/wp-content/uploads/2015/03/K39520fandturqRMS1.jpg",
     },
     {
       name: "Respira",
       desc: "Outdoor bar table and stool",
       price: "Rp 500.000",
       tag: "New",
-      image: "https://i.ibb.co/wC5yN6n/table.jpg",
+      image: "https://tse2.mm.bing.net/th/id/OIP.dUqnfbouDI8t0UEthIReUQHaE8?pid=Api&P=0&h=180",
     },
     {
       name: "Grifo",
       desc: "Night lamp",
       price: "Rp 1.500.000",
-      image: "https://i.ibb.co/3NGm9nS/lamp.jpg",
+      image: "https://tse3.mm.bing.net/th/id/OIP.4DFHyIuIg9veQbdaDlLQwAHaE8?pid=Api&P=0&h=180",
     },
     {
       name: "Muggo",
       desc: "Small mug",
       price: "Rp 150.000",
       tag: "New",
-      image: "https://i.ibb.co/2ckZrbJ/mug.jpg",
+      image: "https://images.pexels.com/photos/276528/pexels-photo-276528.jpeg?cs=srgb&dl=pexels-pixabay-276528.jpg&fm=jpg",
     },
     {
       name: "Pingky",
@@ -51,14 +51,14 @@ export default function Products() {
       price: "Rp 7.000.000",
       oldPrice: "Rp 14.000.000",
       discount: "-50%",
-      image: "https://i.ibb.co/WPDm6Yp/bed.jpg",
+      image: "https://tse1.mm.bing.net/th/id/OIP.hyW4wxvFUlopJWp9NFd5jwHaE9?pid=Api&P=0&h=180",
     },
     {
       name: "Potty",
       desc: "Minimalist flower pot",
       price: "Rp 500.000",
       tag: "New",
-      image: "https://i.ibb.co/nbfyf3q/pot.jpg",
+      image: "https://tse4.mm.bing.net/th/id/OIP.DDHiezGZomKBi5OHMjguogHaEo?pid=Api&P=0&h=180",
     },
   ];
 

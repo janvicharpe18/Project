@@ -11,7 +11,7 @@ export default function Blog() {
       category: "Wood",
       image: "https://images.unsplash.com/photo-1618424181497-157f25b6ddd5?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8bGFwdG9wJTIwY29tcHV0ZXJ8ZW58MHx8MHx8fDA%3D",
       excerpt:
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse varius enim in eros elementum tristique..."
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse varius enim in eros elementum tristique, literature and architecture are obvious examples. Furniture and interior design are, in lots of ways, just as indicative of the culture of the time. Technology, fashions and available materials all influenced the way we decorated our home and what we put in it."
     },
     {
       id: 2,
@@ -19,9 +19,9 @@ export default function Blog() {
       date: "03 Aug 2022",
       author: "Admin",
       category: "Handmade",
-      image: "https://source.unsplash.com/800x400/?notebook,planning",
+      image: "https://cdn1.matadornetwork.com/blogs/1/2013/04/Handwriting-close-up-of-hands-writing-with-pen-and-paper-1200x853.jpg",
       excerpt:
-        "Curabitur blandit tempus porttitor. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis..."
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse varius enim in eros elementum tristique, literature and architecture are obvious examples. Furniture and interior design are, in lots of ways, just as indicative of the culture of the time. Technology, fashions and available materials all influenced the way we decorated our home and what we put in it."
     },
     {
       id: 3,
@@ -29,9 +29,9 @@ export default function Blog() {
       date: "03 Aug 2022",
       author: "Admin",
       category: "Crafts",
-      image: "https://source.unsplash.com/800x400/?workspace,coffee",
+      image: "https://i.pinimg.com/originals/5c/b5/34/5cb5344bd3af65f75fd3da0aaf67df58.jpg",
       excerpt:
-        "Donec id elit non mi porta gravida at eget metus. Praesent commodo cursus magna, vel scelerisque nisl consectetur..."
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse varius enim in eros elementum tristique, literature and architecture are obvious examples. Furniture and interior design are, in lots of ways, just as indicative of the culture of the time. Technology, fashions and available materials all influenced the way we decorated our home and what we put in it."
     },
   ];
 

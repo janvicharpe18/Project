@@ -1,0 +1,49 @@
+.cart-page {
+  font-family: Arial, sans-serif;
+}
+
+/* Hero Banner */
+.cart-hero {
+  text-align: center;
+  padding: 4rem 1rem;
+  background: url("https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=1350&q=80")
+    center/cover no-repeat;
+  color: black;
+  position: relative;
+}
+
+.cart-hero::after {
+  content: "";
+  position: absolute;
+  top: 60;
+  left: 20;
+  right: 20;
+  bottom: 60;
+  background: rgba(255, 255, 255, 0.6); /* overlay for blur effect */
+}
+
+.cart-hero h1 {
+  position: relative;
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin: 0;
+  z-index: 1;
+}
+
+.cart-hero p {
+  position: relative;
+  margin-top: 0.5rem;
+  font-size: 1rem;
+  color: #333;
+  z-index: 1;
+}
+
+.cart-hero span {
+  margin: 0 0.3rem;
+}
+
+/* Cart Content */
+.cart-content {
+  padding: 3rem 10%;
+  text-align: center;
+}
